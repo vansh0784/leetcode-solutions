@@ -1,5 +1,5 @@
 class NumArray {
-    vector<int> prefix, og_array;
+    vector<int> prefix;
 public:
     NumArray(vector<int>& nums) {
         prefix.resize(nums.size() + 1, 0);
